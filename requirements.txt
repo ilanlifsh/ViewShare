@@ -1,0 +1,10 @@
+aiohttp
+aiortc
+av
+cryptography
+numpy
+opencv-python
+PySide6
+pyaudio
+qasync
+watchdog
